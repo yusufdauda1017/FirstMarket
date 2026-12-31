@@ -2,7 +2,7 @@
 
 A marketplace application for browsing products, placing orders and coordinating checkout, payments and fulfilment. Customers can pay in full using direct payment processing or use product-specific instalment plans where available.
 
-**Status:** Active development · [Source](https://github.com/yusufdauda1017/FirstMarket/tree/develop) · [Project website](https://firstmaket.com/) (owner-provided; independent verification pending)
+**Status:** Active development · [Source](https://github.com/yusufdauda1017/FirstMarket/tree/develop) · [Project website](https://firstmaket.com/) (hosting returned HTTP 403 — app stopped — on 1 January 2027)
 
 **Flutter mobile application:** ongoing development; source code is not included in this repository at present.
 

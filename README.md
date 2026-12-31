@@ -18,7 +18,9 @@ Laravel 12 · PHP · React 18 · TypeScript · Inertia.js · Tailwind CSS · Vit
 
 ## Development status
 
-This repository is under development. A production-ready deployment, passing CI and public demo are not claimed. The develop branch contains the application code; this branch serves as the project entry point.
+This repository is under development. [Project website](https://firstmaket.com/) (owner-provided; independent availability and deployment verification pending). Passing CI and production readiness are not claimed. The develop branch contains the application code; this branch serves as the project entry point.
+
+**Flutter mobile application:** ongoing development; source code is not included in this repository at present.
 
 For a local review, clone the develop branch:
 
